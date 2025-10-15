@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 20px;
+  background-color: #15202b; /* fundo escuro tipo Twitter */
+  color: #ffffff;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1da1f2; /* azul Twitter */
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 20px;
+  background-color: #192734;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+input[type="text"], textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #22303c;
+  color: #ffffff;
+}
+
+input::placeholder, textarea::placeholder {
+  color: #8899a6;
+}
+
+button {
+  padding: 12px;
+  font-size: 1rem;
+  background-color: #1da1f2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #0d8ddb;
+}
+
+.post-card {
+  background-color: #192734;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 3px 5px rgba(0,0,0,0.4);
+  margin-bottom: 15px;
+}
+
+.post-card h2 {
+  margin: 0 0 10px;
+  color: #1da1f2;
+}
+
+.post-card p {
+  margin: 0;
+  color: #e1e8ed;
+}
